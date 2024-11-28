@@ -25,9 +25,9 @@
     "vitepress": "^1.5.0"
   },
   "scripts": {
-    "dev:server": "nodemon server/index.js",
-    "dev:client": "cd client && yarn run dev",
-    "dev": "concurrently --kill-others-on-fail \"yarn dev:server\" \"yarn dev:client\"",
+    "dev:server": "node init && nodemon server/index.js",
+    "dev:client": "node init && cd client && yarn run dev",
+    "dev": "node init && concurrently --kill-others-on-fail \"yarn dev:server\" \"yarn dev:client\"",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs"
